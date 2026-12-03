@@ -1,9 +1,9 @@
-# JobSearch OS Settings (template)
+# Wellsought Settings (template)
 
-The setup skill writes this as a Google Doc titled `JobSearch OS Settings` in the user's Drive year folder. Users may also paste it into their Claude Project instructions. Values in [brackets] are placeholders.
+The setup skill writes this as a Google Doc titled `Wellsought Settings` in the user's Drive year folder. Users may also paste it into their Claude Project instructions. Values in [brackets] are placeholders.
 
 ```
-JobSearch OS settings
+Wellsought settings
 
 ABOUT ME
 - Name: [name]
@@ -31,7 +31,7 @@ SCOUT
 - Fit threshold: [7] out of 10
 - Schedule: [twice a day at 7am and 3pm / once a day at 7am / weekdays at 7am / only when I ask]
 - Matches go to: the Scouted tab in the tracker
-- Scout log: JobSearch OS Scout Log (Google Doc in the year folder)
+- Scout log: Wellsought Scout Log (Google Doc in the year folder)
 
 DRIVE
 - Year folder ID: [folder ID]

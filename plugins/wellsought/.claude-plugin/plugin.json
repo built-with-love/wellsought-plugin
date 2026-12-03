@@ -1,0 +1,13 @@
+{
+  "name": "wellsought",
+  "version": "0.7.0",
+  "description": "The easier way to find your best role. Scout job alerts with honest fit scores, keep one tracker sheet and one Drive folder per company, sync Gmail and Calendar on demand, draft cover letters, prep for interviews, draft thank-yous and weigh offers. You stay in charge of every decision and every message.",
+  "author": {
+    "name": "Kevin Segedi",
+    "url": "https://kevinsegedi.com"
+  },
+  "homepage": "https://wellsought.kevinsegedi.com",
+  "repository": "https://github.com/built-with-love/wellsought",
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["job search", "career", "fit score", "tracker", "cover letter", "interview prep", "offers", "google workspace"]
+}

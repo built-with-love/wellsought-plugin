@@ -1,13 +1,13 @@
 {
-  "name": "jobsearch-os",
+  "name": "wellsought",
   "owner": { "name": "Kevin Segedi", "url": "https://kevinsegedi.com" },
-  "metadata": { "description": "JobSearch OS: run your job search with Claude and your Google apps, with you in charge of every decision." },
+  "metadata": { "description": "Wellsought: the easier way to find your best role. Run your job search with Claude and your Google apps, with you in charge of every decision." },
   "plugins": [
     {
-      "name": "jobsearch-os",
-      "source": "./plugins/jobsearch-os",
-      "description": "Setup interview, on-demand Gmail and Calendar syncs into a Google Sheet tracker, application drafting, job-alert scouting, interview prep briefs, thank-you drafts, and offer comparison and negotiation.",
-      "version": "0.6.1",
+      "name": "wellsought",
+      "source": "./plugins/wellsought",
+      "description": "Setup interview, job-alert scouting with fit scores, on-demand Gmail and Calendar syncs into a Google Sheet tracker, application drafting, interview prep briefs, thank-you drafts, and offer comparison and negotiation.",
+      "version": "0.7.0",
       "license": "CC-BY-NC-4.0"
     }
   ]

@@ -5,12 +5,12 @@ description: >
   "I just finished my interview", "draft thank-you emails", "write thank-you notes",
   or "follow up with the interviewers".
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # After the interview: thank-you drafts and a review block
 
-Read the `jobsearch-os-rules` skill first and load the user's settings. Claude drafts. The user edits and sends. Never send.
+Read the `wellsought-rules` skill first and load the user's settings. Claude drafts. The user edits and sends. Never send.
 
 ## 1. Inputs
 

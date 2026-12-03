@@ -1,16 +1,16 @@
 ---
 name: setup
 description: >
-  This skill should be used when the user runs "/setup", says "set up JobSearch OS",
+  This skill should be used when the user runs "/setup", says "set up Wellsought",
   "configure my job search", "start my job search setup", "build my job tracker",
-  or wants to create or change their JobSearch OS settings, tracker sheet or Drive folders.
+  or wants to create or change their Wellsought settings, tracker sheet or Drive folders.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
-# Set up JobSearch OS
+# Set up Wellsought
 
-Interview the user, save their settings, and build the tracker. Read the `jobsearch-os-rules` skill first for the standing rules, including "How to ask" in section 7.
+Interview the user, save their settings, and build the tracker. Read the `wellsought-rules` skill first for the standing rules, including "How to ask" in section 7.
 
 ## How this interview works
 
@@ -24,7 +24,7 @@ Interview the user, save their settings, and build the tracker. Read the `jobsea
 ## Before starting
 
 1. Check that the Gmail, Google Calendar, Google Drive, Google Docs and Google Sheets connectors are available. If any are missing, list them, tell the user to connect them in Claude's connector settings and switch them on for this chat, and stop.
-2. Search Drive for an existing `JobSearch OS Settings` doc. If one exists, read it and ask whether the user wants to update it or start over (*Choices*: Update my settings (Recommended), Start over).
+2. Search Drive for an existing `Wellsought Settings` doc. If one exists, read it and ask whether the user wants to update it or start over (*Choices*: Update my settings (Recommended), Start over).
 3. Look up the user's Gmail labels. If one looks like a job label (for example contains "job"), ask the user to confirm it. If none exists, explain that Claude can create the label, but the Gmail filter that applies it has to be made in Gmail by the user (Settings, then Filters, or the sliders icon in the search bar), and offer to create the label.
 4. In a separate message, look up Drive folders named for the current year. If one fits, ask the user to confirm it. If none exists, offer to create it with `Rejected` and `Inactive` subfolders.
 
@@ -90,9 +90,9 @@ Every job description is archived, including referrals. Do not ask about skippin
 
 ## Save the settings
 
-1. Write the answers in the layout from `../jobsearch-os-rules/references/settings-template.md`, leaving the tracker Sheet ID as a placeholder. Fill skipped answers with the recommended default and mark them "(default)".
+1. Write the answers in the layout from `../wellsought-rules/references/settings-template.md`, leaving the tracker Sheet ID as a placeholder. Fill skipped answers with the recommended default and mark them "(default)".
 2. Show the full text and ask for changes. Apply only the changes asked for.
-3. Once confirmed, create a Google Doc titled `JobSearch OS Settings` in the Drive year folder with that text. Give the user the link.
+3. Once confirmed, create a Google Doc titled `Wellsought Settings` in the Drive year folder with that text. Give the user the link.
 4. If the user works inside a Claude Project, suggest pasting the same text into the Project instructions so every chat loads it.
 
 ## Build the tracker
@@ -102,5 +102,5 @@ Every job description is archived, including referrals. Do not ask about skippin
 3. Create a Google Sheet named `[Year]_Job_Applications` in the year folder with five tabs: Applications, Scouted, Offers, Dashboard and Legend. Follow `references/tracker-spec.md`. Use open-ended ranges in every Dashboard formula so new rows are always counted.
 4. Read the sheet back and confirm the Dashboard formulas calculate.
 5. Write the new Sheet ID into the settings doc, replacing the placeholder, and read it back.
-6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the JobSearch OS `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. Remind them that notifications only arrive if they're allowed for the Claude app on their phone or computer. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
+6. Set up scouting if the user chose a schedule. If this client can create scheduled tasks, create one per scout time: a recurring task in the user's time zone whose prompt says to run the Wellsought `/scout` skill, with push notifications on. Set it a few minutes before the hour, because runs at the top of the hour can be delayed, and tell the user the exact times. Remind them that notifications only arrive if they're allowed for the Claude app on their phone or computer. If scheduled tasks aren't available here, tell the user how to add one in Claude that runs `/scout` at their chosen times, and that they can type `/scout` any time.
 7. Tell the user setup is done and suggest a first sync: "Run, last 90 days."

@@ -1,25 +1,25 @@
 ---
-name: jobsearch-os-rules
+name: wellsought-rules
 description: >
-  This skill should be used whenever a JobSearch OS task touches the user's job search tracker,
+  This skill should be used whenever a Wellsought task touches the user's job search tracker,
   job search Drive folders, Gmail job label, interview calendar, cover letters, resumes or
   thank-you emails, for example "update my tracker", "file this in the company folder",
-  "what's the status of my applications", or before running any other JobSearch OS skill
+  "what's the status of my applications", or before running any other Wellsought skill
   (setup, run, apply, prep, thanks). It holds the standing rules and how to load the user's settings.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
-# JobSearch OS: standing rules
+# Wellsought: standing rules
 
-JobSearch OS is a human-in-the-loop job search workflow. Claude drafts, files, tracks and prepares. The user finds the roles, decides, applies, interviews, edits and sends. Never send an email, submit an application, or delete or trash a file unless the user explicitly asks in this conversation.
+Wellsought is a human-in-the-loop job search workflow. Claude drafts, files, tracks and prepares. The user finds the roles, decides, applies, interviews, edits and sends. Never send an email, submit an application, or delete or trash a file unless the user explicitly asks in this conversation.
 
 ## 1. Load the user's settings first
 
-Every JobSearch OS task depends on the user's own details. Load them before doing anything else:
+Every Wellsought task depends on the user's own details. Load them before doing anything else:
 
-1. If the conversation or Project instructions already contain a "JobSearch OS settings" block, use it.
-2. Otherwise, search Google Drive for a Google Doc whose title contains `JobSearch OS Settings` and read it.
+1. If the conversation or Project instructions already contain a "Wellsought settings" or "Wellsought settings" block, use it.
+2. Otherwise, search Google Drive for a Google Doc whose title contains `Wellsought Settings` and read it. If there is none, look for one titled `Wellsought Settings` (the plugin's former name), use it, and offer once to rename it to `Wellsought Settings`.
 3. If neither exists, stop and tell the user to run the setup skill (`/setup`) first. Do not guess any ID, label or rule.
 
 The settings hold: name, target roles and level, locations, pay floor, search email or alias, portfolio and LinkedIn links, Gmail label name, Drive year folder ID, tracker Sheet ID, status list, ghosted window in days, file naming patterns, cover letter header and writing rules, banned words, claims the user won't make, mock interview lengths, thank-you and review timing, approval boundaries, and working style. See `references/settings-template.md` for the exact layout.
@@ -65,7 +65,7 @@ If a task needs something only the user can supply (a job description, interview
 
 ## 7. How to ask
 
-These apply to every JobSearch OS skill.
+These apply to every Wellsought skill.
 
 - **One request per message.** Ask for one thing, wait for the answer, then ask for the next. Never bundle requests, even short or related ones. Ask in order of what the task needs first.
 - **Pre-fill from the user's accounts.** Before asking for anything that may already exist in Gmail, Calendar or Drive (a label, a folder, an email address, a job description, an interview time, an interviewer's name, a referrer's email), look it up. If found, ask the user to confirm it instead of typing it.

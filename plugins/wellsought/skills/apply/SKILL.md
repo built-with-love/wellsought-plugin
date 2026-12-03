@@ -6,14 +6,14 @@ description: >
   "tailor my resume", "which resume should I use", "archive this job description",
   "I got a referral", or "answer these application questions".
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # Apply: archive, fit, resume and cover letter
 
-Read the `jobsearch-os-rules` skill first and load the user's settings. The user decides whether to apply and submits the application. Claude prepares.
+Read the `wellsought-rules` skill first and load the user's settings. The user decides whether to apply and submits the application. Claude prepares.
 
-**How to ask.** Follow section 7 of `jobsearch-os-rules`: one request per message, pre-fill from Gmail and Drive where possible (for example the referrer's email from past messages), tappable choices for yes-or-no and short-list questions, and record any extra answers the user gives at once.
+**How to ask.** Follow section 7 of `wellsought-rules`: one request per message, pre-fill from Gmail and Drive where possible (for example the referrer's email from past messages), tappable choices for yes-or-no and short-list questions, and record any extra answers the user gives at once.
 
 ## 1. Inputs
 

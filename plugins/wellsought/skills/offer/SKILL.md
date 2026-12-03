@@ -5,12 +5,12 @@ description: >
   "compare my offers", "should I take this offer", "help me negotiate", "counter this offer",
   "when is my offer deadline", "accept the offer", "decline the offer", or shares an offer letter.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # Offers: capture, compare, negotiate, decide
 
-Read the `jobsearch-os-rules` skill first, load the user's settings, and follow "How to ask" in section 7.
+Read the `wellsought-rules` skill first, load the user's settings, and follow "How to ask" in section 7.
 
 The user makes every decision about an offer. Claude organizes the numbers, drafts, and reminds. Never accept, decline or counter on the user's behalf, and never send anything. Claude is not a lawyer or a financial advisor: say so once when giving negotiation or equity guidance, and suggest a professional for contract terms, non-competes, or tax questions on equity.
 

@@ -3,20 +3,20 @@ name: scout
 description: >
   This skill should be used when the user runs "/scout" or says "scout for jobs",
   "check my job alerts", "any good postings today?", "find roles that fit me",
-  "review my job alert emails", or when a scheduled task asks for a JobSearch OS scout.
+  "review my job alert emails", or when a scheduled task asks for a Wellsought scout.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # Scout: surface postings worth a look
 
-Review new job-alert emails, read the postings, score each one against the user's settings, and list only the ones at or above the fit threshold. Read the `jobsearch-os-rules` skill first and load the user's settings.
+Review new job-alert emails, read the postings, score each one against the user's settings, and list only the ones at or above the fit threshold. Read the `wellsought-rules` skill first and load the user's settings.
 
 Scouting only brings postings to the user's attention. Never apply, never add or change rows on the Applications tab, never draft a cover letter, and never contact anyone. The one tracker change `/scout` makes is adding matches to the Scouted tab. The user decides what moves on to `/apply`.
 
 ## 1. Window and sources
 
-1. Load the scout log: a Google Doc titled `JobSearch OS Scout Log` in the Drive year folder. If it doesn't exist, create it with a one-line description and an empty "Reviewed postings" list. The log records each posting already reviewed (company, role, link or job ID, score, date) and the time of the last scout.
+1. Load the scout log: a Google Doc titled `Wellsought Scout Log` in the Drive year folder (or `Wellsought Scout Log`, from before the rename). If it doesn't exist, create it with a one-line description and an empty "Reviewed postings" list. The log records each posting already reviewed (company, role, link or job ID, score, date) and the time of the last scout.
 2. Search window: from the "Last scout" time in the log to now. If there is no last scout, use the last 24 hours. If the user named a window ("scout the last 3 days"), use that.
 3. Sources: the "Job alert sources" list in the settings. If the settings have none, use these defaults and say so:
    - Job boards: LinkedIn job alerts (`jobalerts-noreply@linkedin.com`, `jobs-noreply@linkedin.com`), Indeed (`match.indeed.com`), Glassdoor (`noreply@glassdoor.com`), ZipRecruiter, Built In, Wellfound, Dice

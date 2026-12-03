@@ -5,12 +5,12 @@ description: >
   "sync my job search", "update my tracker", "check my job emails", "any new rejections?",
   or asks for a refresh of application statuses from Gmail and Calendar.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
-# Run a JobSearch OS sync
+# Run a Wellsought sync
 
-Sweep Gmail and Calendar and bring the tracker up to date. Read the `jobsearch-os-rules` skill first and load the user's settings. Syncs run only when the user asks, never on a schedule.
+Sweep Gmail and Calendar and bring the tracker up to date. Read the `wellsought-rules` skill first and load the user's settings. Syncs run only when the user asks, never on a schedule.
 
 ## 1. Set the window
 
