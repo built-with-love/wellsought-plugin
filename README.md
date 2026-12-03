@@ -56,10 +56,6 @@ The desktop app sometimes keeps showing the version you first installed and says
 
 If none of these work, the plugin still runs on the older version. You can follow the setup steps in the [article](https://wellsought.kevinsegedi.com/story.html) instead, or use Claude Code, which picks up updates with the command above.
 
-## Website
-
-The `site/` folder holds the static website at wellsought.kevinsegedi.com, ready for Cloudflare Pages or any static host.
-
 ## Changes
 
 See [CHANGELOG.md](CHANGELOG.md).
