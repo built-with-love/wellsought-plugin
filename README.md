@@ -8,7 +8,12 @@ A free Claude plugin that runs your job search with Claude and the Google apps y
 
 Read the full article: [Wellsought: How I run my job search with AI (and what I still do myself)](https://wellsought.kevinsegedi.com/story.html)
 
-## Install
+## Two ways to use it, both free
+
+- **The plugin** is the easiest way. It needs Claude Pro or higher, because Claude's free plan doesn't support plugins.
+- **By hand** works on any Claude plan, including the free one. Follow the [step-by-step guide](https://wellsought.kevinsegedi.com/story.html#build) and [download the prompts](https://wellsought.kevinsegedi.com/wellsought-prompts.txt).
+
+## Install the plugin
 
 **Claude desktop app (Cowork):** open Customize, then Plugins, select Add marketplace, enter `built-with-love/wellsought`, then install Wellsought.
 
