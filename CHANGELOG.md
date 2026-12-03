@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.7.0 (December 2026)
-- JobSearch OS is now Wellsought, at github.com/built-with-love/wellsought. Commands, settings and trackers stay the same.
+- JobSearch OS is now Wellsought, at github.com/built-with-love/wellsought-plugin. Commands, settings and trackers stay the same.
 - Settings doc is now `Wellsought Settings` and the scout log `Wellsought Scout Log`. Older `JobSearch OS` docs are still found, with an offer to rename them.
 - New icon and website: wellsought.kevinsegedi.com.
 

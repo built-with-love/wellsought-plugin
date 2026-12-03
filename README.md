@@ -15,12 +15,12 @@ Read the full article: [Wellsought: How I run my job search with AI (and what I 
 
 ## Install the plugin
 
-**Claude desktop app (Cowork):** open Customize, then Plugins, select Add marketplace, enter `built-with-love/wellsought`, then install Wellsought.
+**Claude desktop app (Cowork):** open Customize, then Plugins, select Add marketplace, enter `built-with-love/wellsought-plugin`, then install Wellsought.
 
 **Claude Code:**
 
 ```
-/plugin marketplace add built-with-love/wellsought
+/plugin marketplace add built-with-love/wellsought-plugin
 /plugin install wellsought@wellsought
 ```
 
@@ -32,7 +32,7 @@ See [the plugin README](plugins/wellsought/README.md) for what each skill does.
 
 Wellsought was called JobSearch OS until version 0.7.0, at `built-with-love/jobsearch-os`. Your settings doc, tracker and Drive folders keep working as they are. Wellsought still finds a `JobSearch OS Settings` doc and offers to rename it.
 
-To switch, remove the old `built-with-love/jobsearch-os` marketplace in Customize, then Plugins (or `/plugin marketplace remove jobsearch-os` in Claude Code), then add `built-with-love/wellsought` and install Wellsought as above. If you set up scheduled scouts that mention JobSearch OS, they keep running; you can edit their text to say Wellsought.
+To switch, remove the old `built-with-love/jobsearch-os` marketplace in Customize, then Plugins (or `/plugin marketplace remove jobsearch-os` in Claude Code), then add `built-with-love/wellsought-plugin` and install Wellsought as above. If you set up scheduled scouts that mention JobSearch OS, they keep running; you can edit their text to say Wellsought.
 
 ## Scout notifications
 
@@ -50,7 +50,7 @@ The current version is listed in `plugins/wellsought/.claude-plugin/plugin.json`
 
 The desktop app sometimes keeps showing the version you first installed and says you're already up to date, even after a new version is published here. This is a known issue with plugins added from a GitHub marketplace, not with this plugin. Try these in order:
 
-1. **Remove and re-add the marketplace.** In Customize, then Plugins, remove `built-with-love/wellsought`. Quit and reopen the desktop app. Add the marketplace again and install Wellsought.
+1. **Remove and re-add the marketplace.** In Customize, then Plugins, remove `built-with-love/wellsought-plugin`. Quit and reopen the desktop app. Add the marketplace again and install Wellsought.
 2. **Uninstall the plugin, then reinstall it** from the marketplace.
 3. **Upload the plugin file directly.** Download this repository (Code, then Download ZIP), unzip it, and zip the contents of the `plugins/wellsought` folder (not the folder itself). Rename the zip to `wellsought.plugin` and upload it in Customize, then Plugins. Check the version again after you restart the app, because some people report it falling back to the old one.
 

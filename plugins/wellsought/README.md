@@ -60,7 +60,7 @@ The current version is listed in `.claude-plugin/plugin.json`.
 
 The desktop app sometimes keeps showing the version you first installed and says you're already up to date, even after a new version is published here. This is a known issue with plugins added from a GitHub marketplace, not with this plugin. Try these in order:
 
-1. **Remove and re-add the marketplace.** In Customize, then Plugins, remove `built-with-love/wellsought`. Quit and reopen the desktop app. Add the marketplace again and install Wellsought.
+1. **Remove and re-add the marketplace.** In Customize, then Plugins, remove `built-with-love/wellsought-plugin`. Quit and reopen the desktop app. Add the marketplace again and install Wellsought.
 2. **Uninstall the plugin, then reinstall it** from the marketplace.
 3. **Upload the plugin file directly.** Download this repository (Code, then Download ZIP), unzip it, and zip the contents of the `plugins/wellsought` folder (not the folder itself). Rename the zip to `wellsought.plugin` and upload it in Customize, then Plugins. Check the version again after you restart the app, because some people report it falling back to the old one.
 
